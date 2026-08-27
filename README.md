@@ -8,6 +8,21 @@ vote on those options, and see the current winner. The repository intentionally
 starts with documentation and issue prompts only. Patchmill agents should build
 the application from the seeded issues.
 
+## Development
+
+```bash
+npm install   # install dependencies (uses the committed package-lock.json)
+npm run dev   # start the Vite dev server and open the printed local URL
+```
+
+Run checks:
+
+```bash
+npm run typecheck
+npm run lint
+npm run build
+```
+
 ## Demo workflow
 
 After this repository is seeded, try Patchmill manually:
